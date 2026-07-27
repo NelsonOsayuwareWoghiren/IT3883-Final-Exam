@@ -1,0 +1,24 @@
+Sprint 2 Testing
+
+Test Number	Input	Expected Output	Actual Output	Result
+1	1 penny and 2 nickels	0.11	0.11	Passed
+2	4 dimes and 7 quarters	2.15	2.15	Passed
+3	1 quarter and 3 pennies	0.28	0.28	Passed
+4	21 pennies and 17 dimes and 52 quarters	14.91	14.91	Passed
+5	95 dimes and 73 quarters and 22 nickels and 36 pennies	29.21	29.21	Passed
+6	1 nickel and 17 quarters	4.30	4.30	Passed
+7	21 nickels and 15 pennies	1.20	1.20	Passed
+8	1 dime and 1 nickel and 1 penny and 1 quarter	0.41	0.41	Passed
+Additional Test Cases
+Test Number	Input	Expected Result	Actual Result	Result
+9	4 Dimes and 7 Quarters	2.15	2.15	Passed
+10	4 dimes and 7 quarters	2.15	2.15	Passed
+11	-2 nickels	Error message	Error message displayed	Passed
+12	two nickels	Error message	Error message displayed	Passed
+13	3 dollars	Error message	Error message displayed	Passed
+14	0 quarters	0.00	0.00	Passed
+
+Errors Found and Corrected
+
+Sprint 1 could produce errors when the user entered uppercase letters or extra spaces. It also did not provide clear error messages for invalid quantities, negative numbers, or unsupported denominations.
+Sprint 2 corrected these problems by converting the input to lowercase, removing unnecessary spaces, and adding input validation. The corrected program passed all required and additional test cases.

@@ -1,0 +1,17 @@
+Sprint 1 Design 
+
+Pseudocode
+
+Create a dictionary containing the values of pennies, nickels, dimes, and quarters.
+Ask the user to enter a coin statement.
+Split the statement wherever the word “and” appears.
+Set the total amount equal to zero.
+FOR each coin group:
+Split the coin group into separate words.
+Convert the first word into an integer quantity.
+Store the second word as the coin denomination.
+Find the value of the denomination in the coin dictionary.
+Multiply the quantity by the coin value.
+Add the result to the total amount.
+END FOR
+Display the total amount with two decimal places.

@@ -1,0 +1,31 @@
+Sprint 2 Corrected Design 
+
+Corrected Pseudocode
+
+Create a dictionary containing coin values in cents.
+Ask the user to enter a coin statement.
+Convert the entire statement to lowercase.
+Remove unnecessary spaces from the statement.
+Split the statement wherever the word “and” appears.
+Set total cents equal to zero.
+TRY:
+FOR each coin group:
+Split the coin group into separate parts.
+IF the group does not contain exactly two parts:
+Display an invalid statement error.
+STOP processing.
+Convert the first part into an integer quantity.
+IF the quantity is negative:
+Display an error message.
+STOP processing.
+Store the second part as the denomination.
+IF the denomination is not in the coin dictionary:
+Display an unknown denomination error.
+STOP processing.
+Multiply the quantity by the coin value.
+Add the result to total cents.
+END FOR
+Convert total cents into dollars by dividing by 100.
+Display the dollar amount with two decimal places.
+CATCH any input error:
+Display the error message.

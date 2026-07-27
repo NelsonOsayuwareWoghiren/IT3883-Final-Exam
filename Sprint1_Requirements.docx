@@ -1,0 +1,34 @@
+Sprint 1 Requirements
+
+Overview
+
+The program will read a pseudo-English statement describing an amount of money in coins. It will calculate the total value of the coins and display the result as a dollar amount.
+
+Requirements
+
+The program must allow the user to enter one coin statement.
+Each coin group must contain:
+A quantity written as a numeral
+A coin denomination written as a word
+The program must support the following coin denominations:
+Penny or pennies
+Nickel or nickels
+Dime or dimes
+Quarter or quarters
+Multiple coin groups must be separated by the word “and.”
+The program must assign the correct value to each coin:
+Penny: $0.01
+Nickel: $0.05
+Dime: $0.10
+Quarter: $0.25
+The program must multiply each coin quantity by its value.
+The program must add the values of all coin groups.
+The program must display the final amount in dollars with two decimal places.
+
+Example
+
+Input:
+4 dimes and 7 quarters
+
+Output:
+2.15
